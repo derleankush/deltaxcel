@@ -31,9 +31,17 @@ python live-code-sync/stream_notebook.py
 
 Set `TARGET_FILE` and `SESSION_CODE` at the top of the script first.
 
+## Demo build
+
+Runs in the browser with sample data or simple rules, with no backend and no AI model:
+
+```bash
+npx vite build --mode demo
+```
+
 ## Status
 
 - The app expects a PHP/MySQL API under `/backend`, which is **not included here**. Public pages work without it; login and dashboards need it.
 - Team members, testimonials and contact details are placeholder content.
 
-Built in November and December 2025 and published to GitHub in December 2025. The interface was scaffolded with Google AI Studio.
+Built in November and December 2025 and published to GitHub in December 2026. The interface was scaffolded with Google AI Studio.
