@@ -1,20 +1,39 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# DeltaXcel
 
-# Run and deploy your AI Studio app
+An online learning platform frontend for AI and data science courses, with separate student, teacher and admin areas and a live code classroom.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/drive/1x6q0lxkCmwHMAAii8znaNJjMriBhnTE7
+- **Student, teacher and admin dashboards**, each with its own login
+- **Course catalogue** with course detail pages, registration and password reset
+- **Live classroom** where students follow a teacher's session by code
+- **Live notebook sync**: a Python script watches a Jupyter notebook and sends each saved change to the classroom
 
-## Run Locally
+## Tech stack
 
-**Prerequisites:**  Node.js
+React 19, TypeScript, Vite, React Router, Tailwind CSS, Python (notebook sync)
 
+## Run locally
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm install
+npm run dev
+```
+
+Notebook sync:
+
+```bash
+pip install requests
+export DELTAXCEL_LIVE_SECRET=your-secret
+export DELTAXCEL_API_URL=http://localhost/backend/live_session.php
+python live-code-sync/stream_notebook.py
+```
+
+Set `TARGET_FILE` and `SESSION_CODE` at the top of the script first.
+
+## Status
+
+- The app expects a PHP/MySQL API under `/backend`, which is **not included here**. Public pages work without it; login and dashboards need it.
+- Team members, testimonials and contact details are placeholder content.
+
+Built in November and December 2025 and published to GitHub in December 2025. The interface was scaffolded with Google AI Studio.
