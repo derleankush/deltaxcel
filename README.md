@@ -1,5 +1,7 @@
 # DeltaXcel
 
+**Live demo:** [deltaxcel.ankushderle.com](https://deltaxcel.ankushderle.com) (sample data, sign in with any email and password)
+
 An online learning platform frontend for AI and data science courses, with separate student, teacher and admin areas and a live code classroom.
 
 ## Features
